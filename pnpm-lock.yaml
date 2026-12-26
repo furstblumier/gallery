@@ -192,8 +192,8 @@ importers:
         specifier: ^3.3.0
         version: 3.7.8
       '@fontsource-variable/montserrat':
-        specifier: ^5.2.5
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@iconify-json/cib':
         specifier: ^1.2.2
         version: 1.2.3
@@ -558,8 +558,8 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@fontsource-variable/montserrat@5.3.1':
-    resolution: {integrity: sha512-KlgXE1upHkZ4oVuzjI1RgIvHweICnltgti0Z5UA+Yq9bUuHb/1KL9NSeQlqNWLFNmvyfoeffak00DBmW1XfQRg==}
+  '@fontsource-variable/montserrat@6.0.0':
+    resolution: {integrity: sha512-7vhFDzT3bpJRaAhGkoM7PiQrWnvxmv0O0phCUL08QZFc7/mi9RASQTEraGcOD74SpDU6POL3tEQqX+GJhRchvQ==}
 
   '@iconify-json/cib@1.2.3':
     resolution: {integrity: sha512-MMvRXVTHt82z3bYN19JDAjv/X8OBNC/1B3I334SV/1nyhdPeeyvJZVoI1cGuNqYznBjMnWxKPtIhhiVgGQ1CzQ==}
@@ -2499,7 +2499,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@fontsource-variable/montserrat@5.3.1': {}
+  '@fontsource-variable/montserrat@6.0.0': {}
 
   '@iconify-json/cib@1.2.3':
     dependencies:
